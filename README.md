@@ -5,7 +5,7 @@
 MamaCare AI is an AI-powered maternal healthcare platform designed to support pregnant women through intelligent health risk prediction,
 simplified medical report interpretation, and accessible maternal health education. 
 By combining natural language processing and voice technology, 
-the platform aims to improve maternal health awareness and encourage informed healthcare decisions.
+the platform aims to improve maternal health awareness and encourage informed healthcare decisions. Live Url: https://mamacare-piky.onrender.com/
 
 ---
 
